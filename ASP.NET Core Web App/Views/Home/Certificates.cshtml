@@ -1,0 +1,165 @@
+﻿@{
+    ViewData["Title"] = "Сертифікати";
+}
+
+<section class="section container">
+    <h1 class="section-title">Сертифікати</h1>
+    <!-- ===== 5-й семестр ===== -->
+    <h2 class="semester-title">5-й семестр</h2>
+
+    <!-- Плитки платформ (під заголовком семестру) -->
+    <div class="platforms-row">
+        <!-- TryHackMe -->
+        <div class="platform-card">
+            <div class="platform-head">
+                <h3>TryHackMe</h3>
+                <a class="btn-link" href="https://tryhackme.com/p/ВАШ_ПРОФІЛЬ" target="_blank" rel="noopener">Мій профіль →</a>
+            </div>
+
+            <div class="thumbs-grid">
+                <a href="#" class="thumb" data-bs-toggle="modal" data-bs-target="#mediaModal"
+                   data-media="/certs/5/crypto/thm/preview.jpg" data-file="/certs/5/crypto/thm/file.pdf" data-title="Cryptography Basics">
+                    <src="/certs/5/crypto/thm/preview.jpg" alt="Cryptography Basics">
+                </a>
+
+                <a href="#" class="thumb" data-bs-toggle="modal" data-bs-target="#mediaModal"
+                   data-media="/certs/5/websec/thm/preview.jpg" data-file="/certs/5/websec/thm/file.pdf" data-title="Intro to Web Hacking">
+                    <src="/certs/5/websec/thm/preview.jpg" alt="Intro to Web Hacking">
+                </a>
+            </div>
+        </div>
+
+        <!-- HackTheBox -->
+        <div class="platform-card">
+            <div class="platform-head">
+                <h3>HackTheBox</h3>
+                <a class="btn-link" href="https://app.hackthebox.com/profile/ВАШ_ID" target="_blank" rel="noopener">Мій профіль →</a>
+            </div>
+
+            <div class="thumbs-grid">
+                <a href="#" class="thumb" data-bs-toggle="modal" data-bs-target="#mediaModal"
+                   data-media="/certs/5/crypto/htb/preview.jpg" data-file="/certs/5/crypto/htb/file.pdf" data-title="HTB — Cryptography">
+                    <src="/certs/5/crypto/htb/preview.jpg" alt="HTB Cryptography">
+                </a>
+
+                <!-- додавай інші прев'ю тут -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Тепер окремо — список дисциплін (акордеон) -->
+    <div class="accordion" id="disciplinesSem5">
+
+        <!-- Криптографія -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="sem5-crypto-h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sem5-crypto"
+                        aria-expanded="false" aria-controls="sem5-crypto">
+                    Криптографія
+                </button>
+            </h2>
+            <div id="sem5-crypto" class="accordion-collapse collapse" aria-labelledby="sem5-crypto-h" data-bs-parent="#disciplinesSem5">
+                <div class="accordion-body">
+                    <p class="text-muted">Короткий опис курсу або список сертифікатів по криптографії.</p>
+
+                    <div class="grid three">
+                        <article class="work">
+                            <src="/certs/5/crypto/thm/preview.jpg" alt="Cryptography Basics">
+                            <div class="work-meta">
+                                <h3>Cryptography Basics</h3>
+                                <a class="btn btn-cta" href="/certs/5/crypto/thm/file.pdf" target="_blank">Відкрити файл</a>
+                            </div>
+                        </article>
+
+                        <article class="work">
+                            <src="/certs/5/crypto/htb/preview.jpg" alt="HTB Cryptography">
+                            <div class="work-meta">
+                                <h3>HTB — Cryptography</h3>
+                                <a class="btn btn-cta" href="/certs/5/crypto/htb/file.pdf" target="_blank">Відкрити файл</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Кібербезпека (Web Security) -->
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="sem5-websec-h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#sem5-websec"
+                        aria-expanded="false" aria-controls="sem5-websec">
+                    Кібербезпека (Web Security)
+                </button>
+            </h2>
+            <div id="sem5-websec" class="accordion-collapse collapse" aria-labelledby="sem5-websec-h" data-bs-parent="#disciplinesSem5">
+                <div class="accordion-body">
+                    <p class="text-muted">Короткий опис або список сертифікатів по web-безпеці.</p>
+
+                    <div class="grid three">
+                        <article class="work">
+                            <src="/certs/5/websec/thm/preview.jpg" alt="Intro to Web Hacking">
+                            <div class="work-meta">
+                                <h3>Intro to Web Hacking</h3>
+                                <a class="btn btn-cta" href="/certs/5/websec/thm/file.pdf" target="_blank">Відкрити файл</a>
+                            </div>
+                        </article>
+
+                        <!-- ще картки за потреби -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <!-- ========== 6-й семестр ========== -->
+    <h2 class="semester-title">6-й семестр</h2>
+    <div class="accordion" id="accSem6">
+        <div class="accordion-item">
+            <h2 class="accordion-header" id="s6-empty-h">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#s6-empty"
+                        aria-expanded="false" aria-controls="s6-empty">
+                    Наразі порожньо
+                </button>
+            </h2>
+            <div id="s6-empty" class="accordion-collapse collapse" aria-labelledby="s6-empty-h" data-bs-parent="#accSem6">
+                <div class="accordion-body text-muted">
+                    Наразі сертифікатів ще немає
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <p class="mt-4">
+        <a class="btn btn-ghost" asp-controller="Home" asp-action="Index">← На головну</a>
+    </p>
+</section>
+@section Scripts {
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+          const modalLabel = document.getElementById('mediaModalLabel');
+          const modalImg = document.getElementById('mediaModalImg');
+          const mediaOpen = document.getElementById('mediaOpenFile');
+
+          document.querySelectorAll('.thumb').forEach(function (el) {
+            el.addEventListener('click', function (ev) {
+              ev.preventDefault();
+              const src = el.getAttribute('data-media');
+              const title = el.getAttribute('data-title') || '';
+              const file = el.getAttribute('data-file') || src;
+              if (modalLabel) modalLabel.textContent = title;
+              if (modalImg) modalImg.src = src;
+              if (mediaOpen) mediaOpen.href = file;
+            });
+          });
+
+          const mediaModal = document.getElementById('mediaModal');
+          if (mediaModal) {
+            mediaModal.addEventListener('hidden.bs.modal', function () {
+              if (modalImg) modalImg.src = '';
+            });
+          }
+        });
+    </script>
+}

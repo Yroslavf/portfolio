@@ -1,0 +1,33 @@
+﻿@{
+    Layout = null;
+    var title = ViewData["Title"] as string ?? "Портфолио — Посохов Ярослав";
+}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@title</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-row">
+            <a asp-controller="Home" asp-action="Index" class="brand">
+                <span class="logo-shape">ПОРТФОЛІО</span>
+                <small class="brand-sub">Посохов Ярослав</small>
+            </a>
+        </div>
+    </header>
+
+
+    <main role="main">
+        @RenderBody()
+    </main>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    @RenderSection("Scripts", required: false)
+</body>
+</html>
